@@ -23,4 +23,4 @@ touch /etc/suricata/rules/local.rules
 nano /etc/suricata/suricata.yaml
 
 7.	Di sini kami telah menetapkan HOME_NET 139.180.219.239.
-https://user-images.githubusercontent.com/32896213/73326295-3cb78d80-4284-11ea-924e-214789880594.png
+![1](https://github.com/BEAditio/UAS-wiki/issues/1#issue-556623344)
