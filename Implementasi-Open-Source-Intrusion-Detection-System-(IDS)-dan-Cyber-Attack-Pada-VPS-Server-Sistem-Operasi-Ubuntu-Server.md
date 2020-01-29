@@ -23,4 +23,13 @@ touch /etc/suricata/rules/local.rules
 nano /etc/suricata/suricata.yaml
 
 7.	Di sini kami telah menetapkan HOME_NET 139.180.219.239.
-![](https://github.com/BEAditio/UAS-wiki/issues/1#issue-556623344)
+![](https://user-images.githubusercontent.com/32896392/73118925-6a06f180-3f8d-11ea-9866-9a2105a26c52.png)
+
+Jika sudah tekah CTRL+X , Y dan ENTER . untuk menyimpan konfigurasi
+
+8.	Sekarang buka file local.rules untuk menambahkan aturan penyaringan jaringan.
+nano /etc/suricata/rules/local.rules
+
+9.	Kemudian masukan script  dibawah ini kemudian simpan
+alert icmp any any -> 192.168.1.111 any (msg: “ICMP detected”; sid:10000001;)
+![](https://user-images.githubusercontent.com/32896392/73118987-32e51000-3f8e-11ea-9089-27997ee4e7e6.png)
