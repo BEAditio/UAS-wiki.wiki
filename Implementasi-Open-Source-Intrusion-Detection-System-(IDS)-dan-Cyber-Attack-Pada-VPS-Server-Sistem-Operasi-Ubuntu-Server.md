@@ -23,5 +23,3 @@ touch /etc/suricata/rules/local.rules
 nano /etc/suricata/suricata.yaml
 
 7.	Di sini kami telah menetapkan HOME_NET 139.180.219.239.
-
-![](Pictures/1)
